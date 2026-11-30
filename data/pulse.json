@@ -1,44 +1,44 @@
 {
   "es": {
     "ticker": "ES=F",
-    "current": 7292.25,
-    "previous": 7195.75
+    "current": 7366.5,
+    "previous": 7308.25
   },
   "nq": {
     "ticker": "NQ=F",
-    "current": 26609.0,
-    "previous": 26100.25
+    "current": 27122.5,
+    "previous": 26765.0
   },
   "ym": {
     "ticker": "YM=F",
-    "current": 50779.0,
-    "previous": 50228.0
+    "current": 51007.0,
+    "previous": 50821.0
   },
   "rty": {
     "ticker": "RTY=F",
-    "current": 2745.3,
-    "previous": 2706.10009765625
+    "current": 2759.6,
+    "previous": 2754.39990234375
   },
   "vix_spot": {
     "ticker": "^VIX",
-    "current": 24.53,
-    "previous": 26.799999237060547
+    "current": 22.1,
+    "previous": 23.809999465942383
   },
   "tnx": {
     "ticker": "^TNX",
-    "current": 4.932,
-    "previous": 4.8480000495910645
+    "current": 4.923,
+    "previous": 4.935999870300293
   },
   "dxy_spot": {
     "ticker": "DX-Y.NYB",
-    "current": 103.984,
-    "previous": 103.66999816894531
+    "current": 104.396,
+    "previous": 104.01000213623047
   },
   "cl": {
     "ticker": "CL=F",
-    "current": 82.74,
-    "previous": 83.68000030517578
+    "current": 82.78,
+    "previous": 83.08000183105469
   },
-  "_lastUpdated": "2026-11-27T17:41:10Z",
+  "_lastUpdated": "2026-11-30T20:34:34Z",
   "_failedSymbols": []
 }
