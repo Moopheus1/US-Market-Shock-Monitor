@@ -2,41 +2,41 @@
   "symbols": {
     "SPY": {
       "label": "S&P 500",
-      "upVolume": 50181270,
-      "downVolume": 39581055,
-      "flatVolume": 15052893,
-      "barsUsed": 195,
-      "lastBarTimestamp": 1795801500
+      "upVolume": 62450793,
+      "downVolume": 32757097,
+      "flatVolume": 442275,
+      "barsUsed": 390,
+      "lastBarTimestamp": 1796072400
     },
     "QQQ": {
       "label": "NASDAQ 100",
-      "upVolume": 146792785,
-      "downVolume": 92775667,
-      "flatVolume": 0,
-      "barsUsed": 210,
-      "lastBarTimestamp": 1795802400
+      "upVolume": 199928707,
+      "downVolume": 263447055,
+      "flatVolume": 304720,
+      "barsUsed": 390,
+      "lastBarTimestamp": 1796072400
     },
     "DIA": {
       "label": "Dow 30",
-      "upVolume": 771162,
-      "downVolume": 813667,
-      "flatVolume": 5419,
-      "barsUsed": 195,
-      "lastBarTimestamp": 1795801500
+      "upVolume": 1577660,
+      "downVolume": 945174,
+      "flatVolume": 7355,
+      "barsUsed": 390,
+      "lastBarTimestamp": 1796072400
     },
     "IWM": {
       "label": "Russell 2000",
-      "upVolume": 4530183,
-      "downVolume": 4929221,
-      "flatVolume": 159915,
-      "barsUsed": 195,
-      "lastBarTimestamp": 1795801500
+      "upVolume": 20580045,
+      "downVolume": 9810821,
+      "flatVolume": 386796,
+      "barsUsed": 390,
+      "lastBarTimestamp": 1796072400
     }
   },
-  "totalUpVolume": 202275400,
-  "totalDownVolume": 138099610,
-  "upDownRatio": 1.465,
-  "_lastUpdated": "2026-11-27T21:46:16Z",
+  "totalUpVolume": 284537205,
+  "totalDownVolume": 306960147,
+  "upDownRatio": 0.927,
+  "_lastUpdated": "2026-12-01T03:27:22Z",
   "_failedSymbols": [],
   "_methodology": "Bar-direction proxy (1-min bar volume classified by close vs prior close), NOT tick-level aggressor-side (Lee-Ready) volume - that requires paid NBBO quote data."
 }
