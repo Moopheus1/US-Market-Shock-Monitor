@@ -1,10 +1,10 @@
 {
-  "price": 3779.10009765625,
+  "price": 3766.800048828125,
   "prevClose": 3679.5,
-  "changePct": 2.7068921770960728,
-  "change5d": 6.881046593931754,
-  "change20d": -7.215809043548981,
-  "_lastUpdated": "2026-12-03T14:43:20Z",
+  "changePct": 2.37260630053336,
+  "change5d": 6.533174863113672,
+  "change20d": -7.5177989484869885,
+  "_lastUpdated": "2026-12-03T21:03:59Z",
   "_source": "Yahoo Finance (GC=F, COMEX gold futures)",
   "_fetchFailed": false
 }
