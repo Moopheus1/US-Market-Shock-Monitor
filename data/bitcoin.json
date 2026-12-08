@@ -1,10 +1,5 @@
 {
-  "price": 47484.16015625,
-  "prevClose": 47403.43359375,
-  "changePct": 0.1702968675050652,
-  "change5d": -10.001215685031852,
-  "change20d": -24.613079032592154,
-  "_lastUpdated": "2026-12-08T07:14:18Z",
-  "_source": "Yahoo Finance (BTC-USD)",
-  "_fetchFailed": false
+  "_fetchFailed": true,
+  "_fetchError": "HTTP Error 429: Too Many Requests",
+  "_lastUpdated": "2026-12-08T23:03:43Z"
 }
