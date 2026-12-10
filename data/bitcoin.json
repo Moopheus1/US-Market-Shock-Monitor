@@ -1,10 +1,10 @@
 {
-  "price": 49087.078125,
-  "prevClose": 47297.51953125,
-  "changePct": 3.7836203916943654,
-  "change5d": 8.220744520063432,
-  "change20d": -20.701721084787366,
-  "_lastUpdated": "2026-12-10T02:21:22Z",
+  "price": 47792.3515625,
+  "prevClose": 50420.12890625,
+  "changePct": -5.21176244637539,
+  "change5d": 11.09762969896376,
+  "change20d": -18.719081212810675,
+  "_lastUpdated": "2026-12-10T09:54:24Z",
   "_source": "Yahoo Finance (BTC-USD)",
   "_fetchFailed": false
 }
