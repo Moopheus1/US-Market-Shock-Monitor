@@ -1,5 +1,10 @@
 {
-  "_fetchFailed": true,
-  "_fetchError": "HTTP Error 429: Too Many Requests",
-  "_lastUpdated": "2026-12-31T01:48:36Z"
+  "price": 3590.300048828125,
+  "prevClose": 3533.60009765625,
+  "changePct": 1.604594453387147,
+  "change5d": -0.7820717422313344,
+  "change20d": -2.4242410972108983,
+  "_lastUpdated": "2026-12-31T19:38:38Z",
+  "_source": "Yahoo Finance (GC=F, COMEX gold futures)",
+  "_fetchFailed": false
 }
